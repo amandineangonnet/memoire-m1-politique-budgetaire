@@ -1,7 +1,7 @@
 # Mémoire de Recherche M1 — Annonces de politique budgétaire et signaux sur l'état de l'économie
 
 **Auteure :** Amandine Angonnet  
-**Encadrement :** CRESE — Université Marie et Louis Pasteur
+**Encadrement :** Fabien Labondance et Chouaib Jouf - CRESE — Université Marie et Louis Pasteur
 
 ## 📌 Présentation et Problématique
 **Question de recherche :** Dans quelle mesure les signaux budgétaires et les chocs politiques entre 2020 et 2026 influencent-ils la perception du risque souverain et la dynamique des marchés ?
